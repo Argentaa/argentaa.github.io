@@ -72,7 +72,6 @@
       const img = row && row.dataset.img;
       if (!img) { hide(); return; }
       if (previewImg.getAttribute('src') !== img) previewImg.src = img;
-      preview.classList.toggle('portrait', row.dataset.shape === 'portrait');
       preview.classList.add('on');
       visible = true;
       if (!raf) raf = requestAnimationFrame(place);

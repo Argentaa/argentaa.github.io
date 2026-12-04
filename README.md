@@ -3,7 +3,7 @@
 **No ar: https://argentaa.github.io/**
 
 Página única, estática (HTML + CSS + JS), sem build e sem framework.
-Superfície editorial em papel: fundo quente, tinta preta, um vermelho de acento, títulos em grotesk e texto corrido em serifa de jornal.
+Tema escuro por padrão: fundo carvão quente, texto osso, um vermelho de acento, títulos em grotesk e texto corrido em serifa de jornal.
 
 ## Rodar local
 
@@ -27,7 +27,8 @@ assets/         screenshots dos sistemas, conversa do Chefito e og.jpg
 ## O que está no site
 
 - **Índice com 9 projetos**, setor na margem e preview flutuante da tela real no hover.
-- **4 estudos de caso**: Argelog, Chefito, Portal da Procuradoria e Dental IA.
+- **4 estudos de caso**: Argelog, Chefito, Portal da Procuradoria (sem link público) e Dental IA.
+- **Chefito** com painel da bateria de testes e uma conversa de teste lado a lado.
 - **Outros trabalhos** em lista com linhas pontilhadas: Atlética, Conecta Seberi, Lab Dentista, Hermes Helper, Vida+ UK, Vital Compliance, Certificados.
 - **Como eu trabalho** em prosa, stack em lista de definição, contato direto.
 
@@ -57,6 +58,8 @@ Também funciona em qualquer host estático. `og:image` e `canonical` apontam pa
 ## Pendências conscientes
 
 - E-mail no site: `eduardoma890@gmail.com` (veio do histórico do git). Trocar se o contato público for outro.
-- Screenshots do Argelog, Portal, EME e Dental são de outubro/novembro de 2026.
+- A print do Argelog foi capturada do código atual rodando localmente, com dados de demonstração (a faixa amarela na imagem avisa isso).
+- O painel do Chefito é o relatório real da bateria e2e de setembro de 2026.
+- Portal, EME e Dental usam capturas de outubro/novembro de 2026.
 - A conversa do Chefito é um trecho editado de um teste real, com nome e endereço fictícios.
 - Nenhum dado de cliente real aparece nas imagens além de nomes de destino e números agregados.
