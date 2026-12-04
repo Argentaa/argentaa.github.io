@@ -40,9 +40,9 @@
       });
     }, { rootMargin: '0px 0px -10% 0px', threshold: 0.12 });
 
-    doc.querySelectorAll('.reveal, .case, .more-card, .steps li, .stack-col').forEach((el) => io.observe(el));
+    doc.querySelectorAll('.reveal').forEach((el) => io.observe(el));
   } else {
-    doc.querySelectorAll('.reveal, .case, .more-card, .steps li, .stack-col').forEach((el) => el.classList.add('in'));
+    doc.querySelectorAll('.reveal').forEach((el) => el.classList.add('in'));
   }
 
   /* floating preview do índice */
@@ -129,7 +129,7 @@
       const target = doc.querySelector(id);
       if (!target) return;
       e.preventDefault();
-      const y = target.getBoundingClientRect().top + window.scrollY - 78;
+      const y = target.getBoundingClientRect().top + window.scrollY - 76;
       window.scrollTo({ top: y, behavior: reduce ? 'auto' : 'smooth' });
     });
   });
