@@ -68,9 +68,11 @@
       if (visible) raf = requestAnimationFrame(place);
     };
 
-    const show = (img) => {
+    const show = (row) => {
+      const img = row && row.dataset.img;
       if (!img) { hide(); return; }
       if (previewImg.getAttribute('src') !== img) previewImg.src = img;
+      preview.classList.toggle('portrait', row.dataset.shape === 'portrait');
       preview.classList.add('on');
       visible = true;
       if (!raf) raf = requestAnimationFrame(place);
@@ -84,10 +86,10 @@
 
     list.addEventListener('mouseenter', () => {}, true);
     list.querySelectorAll('.idx').forEach((row) => {
-      row.addEventListener('mouseenter', () => show(row.dataset.img));
+      row.addEventListener('mouseenter', () => show(row));
       row.addEventListener('mousemove', (e) => { px = e.clientX; py = e.clientY; });
       row.addEventListener('mouseleave', hide);
-      row.addEventListener('focus', () => show(row.dataset.img));
+      row.addEventListener('focus', () => show(row));
       row.addEventListener('blur', hide);
     });
   }

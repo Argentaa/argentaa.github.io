@@ -190,6 +190,8 @@ body.loaded .hero-title .line>span{transform:none}
 }
 .preview img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top center;border:1px solid var(--line-soft)}
 .preview.on{opacity:1;transform:rotate(-2.5deg) scale(1)}
+.preview.portrait{width:min(258px,20vw)}
+.preview.portrait img{aspect-ratio:4/5}
 @media (pointer:coarse),(max-width:900px){.preview{display:none}}
 
 /* ---------- cases ---------- */
