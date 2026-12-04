@@ -1,5 +1,7 @@
 # Eduardo Argenta — portfólio
 
+**No ar: https://argentaa.github.io/**
+
 Site de portfólio em página única, estático (HTML + CSS + JS), sem build e sem dependência de framework.
 Estética editorial escura: tipografia grande, verde-ácido, índice interativo com preview das telas reais e três estudos de caso.
 
@@ -47,13 +49,16 @@ Para trocar uma screenshot, substitua o arquivo em `assets/` mantendo o mesmo no
 
 ## Deploy
 
-Como é estático, funciona em qualquer um destes:
+Publicado no GitHub Pages: repositório `Argentaa/argentaa.github.io`, branch `main` na raiz.
+Cada `git push` na `main` republica em ~1 minuto.
 
-- **GitHub Pages**: publique o conteúdo desta pasta na branch `main` (root) e ative Pages em Settings → Pages.
+Também funciona em qualquer host estático:
+
+- **GitHub Pages**: já ativo (Settings → Pages, branch `main`, pasta `/`).
 - **Netlify / Vercel / Cloudflare Pages**: arraste a pasta ou conecte o repositório; sem comando de build, output `.`.
 - **Dokploy/Traefik**: um container `nginx:alpine` com a pasta montada já resolve.
 
-Depois do deploy, troque `assets/og.jpg` por uma URL absoluta no `og:image` (redes sociais não resolvem caminho relativo) e adicione a URL canônica.
+`og:image` e `canonical` já apontam para `https://argentaa.github.io/`. Se mudar de domínio, atualize os dois e o JSON-LD.
 
 ## Pendências conscientes
 
