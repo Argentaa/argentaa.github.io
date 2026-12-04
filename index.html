@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Eduardo Argenta — software que vira rotina</title>
-<meta name="description" content="Portfólio de Eduardo Argenta, desenvolvedor em Seberi/RS. Sistemas web completos: Argelog, Chefito, Portal da Procuradoria, EME Móveis, Seberi+Limpa, Dental IA.">
-<meta name="theme-color" content="#12110f">
-<meta property="og:title" content="Eduardo Argenta — software que vira rotina">
-<meta property="og:description" content="Seis sistemas no ar, do banco ao deploy. Portfólio 2026.">
+<title>Eduardo Argenta — desenvolvedor de software</title>
+<meta name="description" content="Eduardo Argenta, desenvolvedor de software em Seberi/RS. Sistemas web completos: Argelog, Chefito, Portal da Procuradoria, EME Móveis, Seberi+Limpa e Dental IA.">
+<meta name="theme-color" content="#101010">
+<meta property="og:title" content="Eduardo Argenta — desenvolvedor de software">
+<meta property="og:description" content="Sistemas web de ponta a ponta. Seis no ar, em prefeitura, transportadora, laboratório e delivery.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://argentaa.github.io/">
 <link rel="canonical" href="https://argentaa.github.io/">
@@ -15,326 +15,153 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2312110f'/%3E%3Ctext x='5' y='23' font-family='Georgia' font-size='18' font-style='italic' fill='%23ff6a45'%3Ea%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23101010'/%3E%3Ctext x='8' y='23' font-family='Georgia' font-size='18' fill='%23ddd8cc'%3Ee%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<noscript><style>.hero-title .line>span{transform:none}.reveal{opacity:1;transform:none}</style></noscript>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Eduardo Argenta","jobTitle":"Desenvolvedor de software","email":"mailto:eduardoma890@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Seberi","addressRegion":"RS","addressCountry":"BR"},"sameAs":["https://github.com/Argentaa"],"affiliation":{"@type":"CollegeOrUniversity","name":"Universidade Federal de Santa Maria — campus Frederico Westphalen"},"knowsAbout":["Python","Flask","FastAPI","Postgres","React","Docker","LangGraph","Visão computacional"]}
+{"@context":"https://schema.org","@type":"Person","name":"Eduardo Argenta","jobTitle":"Desenvolvedor de software","email":"mailto:eduardoma890@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Seberi","addressRegion":"RS","addressCountry":"BR"},"sameAs":["https://github.com/Argentaa","https://chefi.to"],"affiliation":{"@type":"CollegeOrUniversity","name":"Universidade Federal de Santa Maria — campus Frederico Westphalen"},"knowsAbout":["Python","Flask","FastAPI","Postgres","React","Docker","LangGraph","Visão computacional"]}
 </script>
 </head>
 <body>
-<div class="grain" aria-hidden="true"></div>
-<div class="progress" aria-hidden="true"><span id="bar"></span></div>
-<div class="cursor" aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"></span></div>
-
-<header class="nav">
-  <a class="brand" href="#top">Eduardo Argenta <span>portfólio</span></a>
-  <nav class="nav-links" aria-label="Seções">
-    <a href="#trabalho">trabalho</a>
-    <a href="#casos">por dentro</a>
-    <a href="#sobre">sobre</a>
-  </nav>
-  <div class="nav-right">
-    <span class="status"><i></i> disponível</span>
-    <span class="clock" id="clock">--:--</span>
-    <a class="nav-cta" href="#contato">contato</a>
+<header class="masthead">
+  <div class="mast-left">
+    <a class="name" href="#top">Eduardo Argenta</a>
+    <span class="place">Seberi, RS</span>
   </div>
+  <nav class="mast-nav">
+    <a href="#trabalho">trabalho</a>
+    <a href="#notas">notas</a>
+    <a href="#sobre">sobre</a>
+    <a href="#contato">contato</a>
+    <a href="curriculo.pdf">currículo <span>pdf</span></a>
+  </nav>
 </header>
 
 <main id="top">
-
-  <section class="hero">
-    <p class="hero-top">Desenvolvedor de software — Seberi, RS</p>
-    <h1 class="hero-title">
-      <span class="line"><span>Software que</span></span>
-      <span class="line"><span>vira <em>rotina</em>.</span></span>
-    </h1>
-
-    <div class="hero-row">
-      <p class="lede">Faço sistemas web de ponta a ponta: banco, backend, interface e deploy. O que está aqui roda em prefeitura, transportadora, laboratório e pizzaria, com gente usando todo dia.</p>
-      <aside class="hero-note">
-        <p><b>Hoje</b> sexto semestre de Sistemas de Informação na UFSM, campus Frederico Westphalen.</p>
-        <p><b>No ar</b> seis sistemas. Os links abrem.</p>
-      </aside>
-    </div>
-
-    <div class="hero-bottom">
-      <a href="#trabalho">ver o trabalho <span>↓</span></a>
-      <span>28 repositórios no GitHub</span>
-      <span>atualizado em dezembro de 2026</span>
-    </div>
+  <section class="intro">
+    <p class="stamp">Atualizado em 4 de dezembro de 2026</p>
+    <h1>Desenvolvedor de software em Seberi, Rio Grande do Sul.</h1>
+    <p>Faço sistemas web de ponta a ponta: banco, backend, interface e deploy. Os projetos abaixo rodam em prefeitura, transportadora, laboratório e delivery, com gente usando todo dia. Seis estão no ar; os links abrem.</p>
+    <p>Estou no sexto semestre de Sistemas de Informação na UFSM, campus Frederico Westphalen. Aprendo construindo, e a maior parte do que sei veio de consertar o que eu mesmo quebrei.</p>
   </section>
 
-  <div class="ticker" aria-hidden="true">
-    <div class="ticker-track">
-      <span>Argelog · Chefito · Portal da Procuradoria · EME Móveis · Seberi+Limpa · Dental IA · Atlética UFSM · Prism · Das Ruas às Telas ·</span>
-      <span>Argelog · Chefito · Portal da Procuradoria · EME Móveis · Seberi+Limpa · Dental IA · Atlética UFSM · Prism · Das Ruas às Telas ·</span>
-    </div>
-  </div>
-
-  <section class="work" id="trabalho">
-    <header class="sec-head">
-      <h2>O que está no ar</h2>
-      <p>Passa o mouse pra ver a tela. O que tem link abre de verdade.</p>
-    </header>
-
-    <div class="index-list" id="indexList">
-      <a class="idx" href="https://www.argelog.site" target="_blank" rel="noopener" data-img="assets/argelog.webp">
-        <span class="idx-sector">logística</span>
-        <span class="idx-name">Argelog</span>
-        <span class="idx-desc">Gestão de fretamento e turismo</span>
-        <span class="idx-tags">Flask · Postgres · Docker</span>
-        <span class="idx-arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="idx" href="#caso-chefito" data-img="assets/chefito-dash.webp">
-        <span class="idx-sector">delivery</span>
-        <span class="idx-name">Chefito</span>
-        <span class="idx-desc">Atendente de pizzaria no WhatsApp</span>
-        <span class="idx-tags">LangGraph · DeepSeek · Postgres</span>
-        <span class="idx-arrow" aria-hidden="true">↓</span>
-      </a>
-      <a class="idx" href="#caso-portal" data-img="assets/portal.webp">
-        <span class="idx-sector">jurídico</span>
-        <span class="idx-name">Portal da Procuradoria</span>
-        <span class="idx-desc">Processos, PAD e audiências</span>
-        <span class="idx-tags">Flask · OnlyOffice · IA</span>
-        <span class="idx-arrow" aria-hidden="true">↓</span>
-      </a>
-      <a class="idx" href="https://github.com/Argentaa/eme-moveis" target="_blank" rel="noopener" data-img="assets/eme.webp">
-        <span class="idx-sector">varejo</span>
-        <span class="idx-name">EME Móveis</span>
-        <span class="idx-desc">ERP e site de marcenaria</span>
-        <span class="idx-tags">Flask · Postgres · WhatsApp</span>
-        <span class="idx-arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="idx" href="https://seberimaislimpa.pmseberi.com.br" target="_blank" rel="noopener" data-img="assets/limpa.webp">
-        <span class="idx-sector">cidade</span>
-        <span class="idx-name">Seberi+Limpa</span>
-        <span class="idx-desc">Coleta e educação ambiental</span>
-        <span class="idx-tags">React · Flask · PWA</span>
-        <span class="idx-arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="idx" href="#caso-dental" data-img="assets/dental.webp">
-        <span class="idx-sector">saúde</span>
-        <span class="idx-name">Dental IA</span>
-        <span class="idx-desc">Segmentação de tomografia</span>
-        <span class="idx-tags">FastAPI · nnU-Net · DICOM</span>
-        <span class="idx-arrow" aria-hidden="true">↓</span>
-      </a>
-      <a class="idx" href="#outros">
-        <span class="idx-sector">esporte</span>
-        <span class="idx-name">Atlética UFSM</span>
-        <span class="idx-desc">PDV, associados e Pix</span>
-        <span class="idx-tags">Flask · Mercado Pago</span>
-        <span class="idx-arrow" aria-hidden="true">↓</span>
-      </a>
-      <a class="idx" href="https://github.com/Argentaa/Prism" target="_blank" rel="noopener" data-img="assets/prism.jpg">
-        <span class="idx-sector">música</span>
-        <span class="idx-name">Prism</span>
-        <span class="idx-desc">Cliente de música para Android</span>
-        <span class="idx-tags">Kotlin · Compose</span>
-        <span class="idx-arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="idx" href="https://dasruasastelas.github.io/das-ruas-as-telas/" target="_blank" rel="noopener" data-img="assets/ruas.webp">
-        <span class="idx-sector">jornalismo</span>
-        <span class="idx-name">Das Ruas às Telas</span>
-        <span class="idx-desc">Reportagem convergente</span>
-        <span class="idx-tags">HTML · áudio · vídeo</span>
-        <span class="idx-arrow" aria-hidden="true">↗</span>
-      </a>
-    </div>
-  </section>
-
-  <section class="cases" id="casos">
-    <header class="sec-head">
-      <h2>Por dentro</h2>
-      <p>Quatro projetos que explicam como eu trabalho. O resto está no índice acima.</p>
-    </header>
-
-    <article class="case" id="caso-argelog">
-      <div class="case-text reveal">
-        <p class="label">SaaS · logística</p>
-        <h3>Argelog</h3>
-        <p class="tagline">A operação de uma transportadora de turismo inteira num sistema.</p>
-        <p>Viagens, ônibus, passageiros e financeiro ficavam em planilhas separadas. Na véspera da excursão, alguém precisava cruzar tudo à mão.</p>
-        <p>Fiz um SaaS multiempresa com mapa de assentos, calendário, financeiro e painel de KPIs. Flask e Postgres no backend, deploy em Docker com atualização sem derrubar sessão.</p>
-        <p>Está em <a href="https://www.argelog.site" target="_blank" rel="noopener">argelog.site</a>, com mais de uma empresa usando a mesma base.</p>
-        <ul class="chips"><li>produto</li><li>backend</li><li>frontend</li><li>infra</li></ul>
-      </div>
-      <figure class="case-figure reveal">
-        <img src="assets/argelog.webp" alt="Painel do Argelog com viagens agendadas e indicadores" loading="lazy">
-        <figcaption>painel do Argelog, layout atual · dados de demonstração</figcaption>
-      </figure>
-    </article>
-
-    <article class="case case-dark" id="caso-chefito">
-      <div class="case-text reveal">
-        <p class="label">IA aplicada · atendimento</p>
-        <h3>Chefito</h3>
-        <p class="tagline">Um atendente de pizzaria que não inventa preço nem pedido.</p>
-        <p>Cardápio muda, cliente escreve errado, pedido chega em áudio, e o modelo adora confirmar coisa que não existe. Num delivery, cada resposta errada custa dinheiro.</p>
-        <p>Montei um grafo em LangGraph com o cardápio como fonte única, checkout em máquina de estados, extração estruturada do pedido e um auditor que barra a resposta antes do envio.</p>
-        <p>Está em teste com uma bateria de conversas que roda a cada mudança. Foi assim que apareceram loops de confirmação, item fantasma e endereço colado.</p>
-        <ul class="chips"><li>Python</li><li>LangGraph</li><li>Postgres</li><li>Redis</li><li>DeepSeek</li></ul>
-      </div>
-      <div class="case-figure chat-wrap reveal">
-        <figure class="dash-shot">
-          <img src="assets/chefito-dash.webp" alt="Painel da bateria de testes do Chefito, com cenários, status e taxa de aprovação" loading="lazy">
-          <figcaption>painel da bateria de testes, 8 cenários, setembro de 2026</figcaption>
-        </figure>
-        <div class="chat">
-          <div class="chat-head"><span>Chefito</span><em>conversa de teste</em></div>
-          <div class="chat-body">
-            <div class="msg in"><p>boa noite, queria uma pizza grande lazzo e uma coca de 2 litros</p><time>21:04</time></div>
-            <div class="msg out"><p>1x Pizza Grande Lazzo, R$ 85,90. Coca de 2L não tem hoje; posso trocar pela de 1,5L?</p><time>21:04</time></div>
-            <div class="msg in"><p>pode ser de um e meio</p><time>21:05</time></div>
-            <div class="msg out"><p>Fechado. É retirada ou entrega?</p><time>21:05</time></div>
-            <div class="msg in"><p>entrega, rua dos cravos 456</p><time>21:06</time></div>
-            <div class="msg out"><p>Anotado. Falta só a forma de pagamento: Pix, cartão ou dinheiro?</p><time>21:06</time></div>
-          </div>
-          <div class="chat-foot"><span>cardápio oficial</span><span>checkout em etapas</span></div>
-        </div>
-        <p class="chat-caption">Trecho editado de uma conversa de teste. Nome e endereço são fictícios.</p>
-      </div>
-    </article>
-
-    <article class="case" id="caso-portal">
-      <div class="case-text reveal">
-        <p class="label">Setor público · jurídico</p>
-        <h3>Portal da Procuradoria</h3>
-        <p class="tagline">Processo, prazo e documento da procuradoria num lugar só.</p>
-        <p>Cada servidor guardava uma parte do processo. Para saber o que vencia na semana, era abrir pasta por pasta e perguntar no corredor.</p>
-        <p>Fiz o portal com processos, PAD, agenda, audiências, pastas, editor OnlyOffice e biblioteca digital, com permissões por papel para procurador, estagiário e administração.</p>
-        <p>Está em produção, no fluxo real da procuradoria municipal.</p>
-        <ul class="chips"><li>Flask</li><li>Postgres</li><li>OnlyOffice</li><li>IA</li><li>Dokploy</li></ul>
-      </div>
-      <figure class="case-figure reveal">
-        <img src="assets/portal.webp" alt="Tela inicial do Portal da Procuradoria" loading="lazy">
-        <figcaption>portal da procuradoria · tela de outubro de 2026</figcaption>
-      </figure>
-    </article>
-
-    <article class="case" id="caso-dental">
-      <div class="case-text reveal">
-        <p class="label">Saúde · visão computacional</p>
-        <h3>Dental IA</h3>
-        <p class="tagline">Quanto osso existe acima do canal mandibular, medido em vez de estimado.</p>
-        <p>Planejar implante depende dessa medida. Fazer isso corte por corte, no olho, é lento e difícil de repetir igual.</p>
-        <p>Usei o DentalSegmentator (nnU-Net, treinado em 470 exames) para segmentar a tomografia, com leitura DICOM e NIfTI, editor de contorno ajustável e orçamento. É pesquisa e demonstração, não diagnóstico.</p>
-        <p>O MVP roda em container, do exame à medida, comparando o modelo com o ajuste manual.</p>
-        <ul class="chips"><li>FastAPI</li><li>nnU-Net</li><li>DICOM</li><li>canvas</li></ul>
-      </div>
-      <figure class="case-figure reveal">
-        <img src="assets/dental.webp" alt="Segmentação de tomografia com estruturas anatômicas destacadas" loading="lazy">
-        <figcaption>dental-ia, segmentação de um exame de demonstração</figcaption>
-      </figure>
-    </article>
-  </section>
-
-  <section class="others" id="outros">
-    <header class="sec-head">
-      <h2>Outros trabalhos</h2>
-      <p>Coisas que fiz e que não cabem num estudo de caso.</p>
-    </header>
-    <ul class="rows">
-      <li class="row reveal">
-        <a href="mailto:eduardoma890@gmail.com?subject=Quero%20ver%20uma%20demo%20do%20sistema%20da%20Atlética%20UFSM">
-          <span class="row-name">Atlética UFSM</span>
-          <span class="row-dots" aria-hidden="true"></span>
-          <span class="row-desc">PDV que puxa a conta sozinho, associados e Pix</span>
-          <span class="row-meta">Flask · Mercado Pago</span>
-        </a>
+  <section id="trabalho">
+    <h2>Trabalho</h2>
+    <ul class="worklist">
+      <li>
+        <span class="sector">logística</span>
+        <p><a href="https://www.argelog.site" target="_blank" rel="noopener">Argelog</a> — gestão de fretamento e turismo, com mapa de assentos, calendário, financeiro e KPIs. Multiempresa. <span class="stack">Flask, Postgres, Docker.</span></p>
       </li>
-      <li class="row reveal">
-        <a href="mailto:eduardoma890@gmail.com?subject=Quero%20ver%20uma%20demo%20do%20Conecta%20Seberi">
-          <span class="row-name">Conecta Seberi</span>
-          <span class="row-dots" aria-hidden="true"></span>
-          <span class="row-desc">Atendimento ao cidadão em WhatsApp e web, sobre o Chatwoot</span>
-          <span class="row-meta">Ruby · Android · LGPD</span>
-        </a>
+      <li>
+        <span class="sector">delivery</span>
+        <p><a href="https://chefi.to" target="_blank" rel="noopener">Chefito</a> — cardápio digital, pedidos e gestão para restaurantes, mais o atendente de IA no WhatsApp. <span class="stack">React, Supabase, LangGraph, DeepSeek.</span></p>
       </li>
-      <li class="row reveal">
-        <a href="mailto:eduardoma890@gmail.com?subject=Quero%20ver%20uma%20demo%20do%20Lab%20Dentista">
-          <span class="row-name">Lab Dentista</span>
-          <span class="row-dots" aria-hidden="true"></span>
-          <span class="row-desc">ERP de laboratório de prótese, com portal do dentista</span>
-          <span class="row-meta">Flask · Evolution API</span>
-        </a>
+      <li>
+        <span class="sector">jurídico</span>
+        <p>Portal da Procuradoria — processos, PAD, agenda, audiências, pastas e editor de documentos, com permissões por papel. <span class="stack">Flask, Postgres, OnlyOffice.</span></p>
       </li>
-      <li class="row reveal">
-        <a href="mailto:eduardoma890@gmail.com?subject=Quero%20saber%20mais%20sobre%20o%20Hermes%20Helper">
-          <span class="row-name">Hermes Helper</span>
-          <span class="row-dots" aria-hidden="true"></span>
-          <span class="row-desc">Automação de tarefas com kanban, calendário e fila com IA</span>
-          <span class="row-meta">Python · React</span>
-        </a>
+      <li>
+        <span class="sector">varejo</span>
+        <p><a href="https://github.com/Argentaa/eme-moveis" target="_blank" rel="noopener">EME Móveis</a> — ERP de marcenaria (estoque, compras, produção, financeiro) e site institucional. <span class="stack">Flask, Postgres, WhatsApp.</span></p>
       </li>
-      <li class="row reveal">
-        <a href="mailto:eduardoma890@gmail.com?subject=Quero%20ver%20uma%20demo%20do%20Vida%2B%20UK">
-          <span class="row-name">Vida+ UK</span>
-          <span class="row-dots" aria-hidden="true"></span>
-          <span class="row-desc">Descontos para brasileiros em Londres, com painel de parceiros</span>
-          <span class="row-meta">React · Flask · Postgres</span>
-        </a>
+      <li>
+        <span class="sector">cidade</span>
+        <p><a href="https://seberimaislimpa.pmseberi.com.br" target="_blank" rel="noopener">Seberi+Limpa</a> — rota de coleta, mapa, denúncias e educação ambiental. Nasceu de um projeto de extensão. <span class="stack">React, Flask, PWA.</span></p>
       </li>
-      <li class="row reveal">
-        <a href="mailto:eduardoma890@gmail.com?subject=Quero%20ver%20uma%20demo%20do%20Vital%20Compliance">
-          <span class="row-name">Vital Compliance</span>
-          <span class="row-dots" aria-hidden="true"></span>
-          <span class="row-desc">Roteiro de verificação sanitária para clínicas e laboratórios</span>
-          <span class="row-meta">Flask · multiempresa</span>
-        </a>
+      <li>
+        <span class="sector">saúde</span>
+        <p>Dental IA — segmentação de tomografia para medir osso acima do canal mandibular, com editor de contorno e orçamento. Pesquisa, não diagnóstico. <span class="stack">FastAPI, nnU-Net, DICOM.</span></p>
       </li>
-      <li class="row reveal">
-        <a href="mailto:eduardoma890@gmail.com?subject=Quero%20ver%20o%20sistema%20de%20certificados">
-          <span class="row-name">Certificados Seberi</span>
-          <span class="row-dots" aria-hidden="true"></span>
-          <span class="row-desc">Cadastro e emissão de certificados para a prefeitura</span>
-          <span class="row-meta">Flask · geração de PDF</span>
-        </a>
+      <li>
+        <span class="sector">esporte</span>
+        <p>Atlética UFSM — PDV que puxa a conta sozinho, gestão de associados e pagamento por Pix. <span class="stack">Flask, Mercado Pago.</span></p>
+      </li>
+      <li>
+        <span class="sector">jornalismo</span>
+        <p><a href="https://dasruasastelas.github.io/das-ruas-as-telas/" target="_blank" rel="noopener">Das Ruas às Telas</a> — reportagem convergente sobre crimes digitais, com áudio, vídeo e infográficos. <span class="stack">HTML, CSS, JS.</span></p>
+      </li>
+      <li>
+        <span class="sector">atendimento</span>
+        <p>Conecta Seberi — atendimento ao cidadão em WhatsApp e web, construído sobre o Chatwoot, com app Android. <span class="stack">Ruby, Android, LGPD.</span></p>
+      </li>
+      <li>
+        <span class="sector">prótese</span>
+        <p>Lab Dentista — ERP de laboratório de prótese com pedidos, prazos, chat e portal do dentista. <span class="stack">Flask, Evolution API.</span></p>
       </li>
     </ul>
   </section>
 
-  <section class="about" id="sobre">
-    <header class="sec-head">
-      <h2>Como eu trabalho</h2>
-      <p>Não começo pelo framework. Começo pelo processo que está doendo.</p>
-    </header>
-    <div class="about-grid">
-      <div class="about-text reveal">
-        <p>Antes de abrir o editor, eu sento com quem usa. O que quebra primeiro quase nunca é o que o cliente pediu na reunião.</p>
-        <p>Depois desenho o fluxo no papel. Se a regra não fecha ali, não é CSS que vai resolver.</p>
-        <p>Entrego em pedaços que já servem, e opero o que entrego: deploy, backup, domínio e o telefone que toca quando algo cai.</p>
-        <p>O Chefito existe porque eu quebrei um atendente de delivery várias vezes até ele parar de mentir. Aprendo mais assim do que lendo documentação.</p>
-      </div>
-      <dl class="stack reveal">
-        <div><dt>backend</dt><dd>Python, Flask, FastAPI, SQLAlchemy, Postgres, Redis</dd></div>
-        <div><dt>frontend</dt><dd>React, TypeScript, HTML/CSS, Vite</dd></div>
-        <div><dt>infra</dt><dd>Docker, Dokploy, Traefik, Nginx, Linux, backup</dd></div>
-        <div><dt>dados e IA</dt><dd>LangGraph, DICOM, nnU-Net, LLMs, transcrição de áudio</dd></div>
-        <div><dt>mobile</dt><dd>Kotlin, Jetpack Compose, PWA</dd></div>
-      </dl>
-    </div>
+  <section id="notas">
+    <h2>Notas</h2>
+
+    <article class="note">
+      <p class="stamp">Argelog · 2026</p>
+      <h3>A planilha não aguentou a temporada</h3>
+      <p>Viagens, ônibus, passageiros e financeiro viviam em planilhas separadas. Na véspera da excursão alguém cruzava tudo à mão, e cada erro aparecia no embarque, com o ônibus parado.</p>
+      <p>Fiz um SaaS multiempresa com mapa de assentos, calendário e financeiro. O deploy é em Docker, com atualização sem derrubar sessão. Está em argelog.site, com mais de uma empresa na mesma base.</p>
+      <figure>
+        <img src="assets/argelog.webp" alt="Painel do Argelog com viagens agendadas, frota e resumo financeiro" loading="lazy">
+        <figcaption>Painel do Argelog, layout atual. Os dados da imagem são de demonstração.</figcaption>
+      </figure>
+    </article>
+
+    <article class="note">
+      <p class="stamp">Chefito · 2026</p>
+      <h3>Um atendente que não pode inventar</h3>
+      <p>No delivery, cardápio muda, cliente escreve errado e pedido chega em áudio. Um modelo de linguagem solto confirma item que não existe e cobra o preço errado; cada resposta dessas custa dinheiro.</p>
+      <p>No site, o dono monta o cardápio e acompanha pedidos e clientes. No WhatsApp, o mesmo cardápio alimenta o atendente, com checkout em etapas e um auditor que barra a resposta antes do envio. Está em chefi.to e em teste com uma bateria de conversas que roda a cada mudança.</p>
+      <figure>
+        <img src="assets/chefito-web.webp" alt="Página inicial do Chefito, com cardápio digital, pedidos e gestão" loading="lazy">
+        <figcaption>chefi.to, o Chefito web: cardápio, pedidos e gestão no mesmo lugar.</figcaption>
+      </figure>
+    </article>
+
+    <article class="note">
+      <p class="stamp">Portal da Procuradoria · 2026</p>
+      <h3>Processo público não cabe em pasta</h3>
+      <p>Cada servidor guardava uma parte do processo. Para saber o que vencia na semana era abrir pasta por pasta e perguntar no corredor; prazo e versão se perdiam no caminho.</p>
+      <p>O portal junta processos, PAD, agenda, audiências, pastas, biblioteca digital e editor OnlyOffice, com permissões por papel para procurador, estagiário e administração. Está em produção, no fluxo real da procuradoria municipal.</p>
+      <figure>
+        <img src="assets/portal.webp" alt="Tela inicial do Portal da Procuradoria" loading="lazy">
+        <figcaption>Portal da Procuradoria, tela de outubro de 2026.</figcaption>
+      </figure>
+    </article>
+
+    <article class="note">
+      <p class="stamp">Dental IA · 2026</p>
+      <h3>Medir osso em vez de estimar</h3>
+      <p>Planejar implante depende de saber quanto osso existe acima do canal mandibular. Fazer isso corte por corte, no olho, é lento e difícil de repetir igual em outro exame.</p>
+      <p>Usei o DentalSegmentator, um nnU-Net aberto treinado em 470 exames, para segmentar a tomografia, com leitura DICOM e NIfTI, editor de contorno ajustável e orçamento. É pesquisa e demonstração, não emite diagnóstico.</p>
+      <figure>
+        <img src="assets/dental.webp" alt="Segmentação de tomografia com estruturas anatômicas destacadas" loading="lazy">
+        <figcaption>Segmentação de um exame de demonstração.</figcaption>
+      </figure>
+    </article>
   </section>
 
-  <section class="contact" id="contato">
-    <p class="label">Contato</p>
-    <h2>Me manda o problema.</h2>
-    <p class="contact-note">Respondo em um dia útil. Se for algo que eu não faço, eu digo na primeira mensagem.</p>
-    <a class="mail" href="mailto:eduardoma890@gmail.com">eduardoma890@gmail.com <span>↗</span></a>
-    <footer class="footer">
-      <span>Eduardo Argenta · Seberi, RS</span>
-      <span>prints de outubro e novembro de 2026</span>
-      <span><a href="https://github.com/Argentaa" target="_blank" rel="noopener">github.com/Argentaa</a></span>
-    </footer>
+  <section id="sobre">
+    <h2>Sobre</h2>
+    <p>Antes de abrir o editor, sento com quem usa. O que quebra primeiro quase nunca é o que o cliente pediu na reunião. Depois desenho o fluxo no papel; se a regra não fecha ali, não é CSS que resolve.</p>
+    <p>Entrego em pedaços que já servem e opero o que entrego: deploy, backup, domínio e o telefone que toca quando algo cai. Software sem operação é protótipo.</p>
+    <p>Trabalho com Python, Flask, FastAPI, Postgres, React e Docker no dia a dia; LangGraph e visão computacional quando o problema pede. Também mexo com Kotlin, Android e automação de WhatsApp.</p>
   </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Me manda o problema. Respondo em um dia útil; se for algo que eu não faço, digo na primeira mensagem.</p>
+    <p class="links">
+      <a href="mailto:eduardoma890@gmail.com">eduardoma890@gmail.com</a>
+      <a href="https://github.com/Argentaa" target="_blank" rel="noopener">github.com/Argentaa</a>
+      <a href="curriculo.pdf">currículo em PDF</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>Eduardo Argenta · Seberi, RS · 2026</p>
+    <p>Página escrita à mão em HTML e CSS, sem framework. As capturas são de outubro e dezembro de 2026.</p>
+  </footer>
 </main>
-
-<div class="preview" id="preview" aria-hidden="true"><img id="previewImg" alt="" src="assets/argelog.webp"></div>
-<script src="app.js"></script>
 </body>
 </html>
