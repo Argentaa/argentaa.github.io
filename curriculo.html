@@ -13,33 +13,35 @@
   html{background:#e8e6e1}
   body{
     margin:0;padding:28px 16px 48px;background:#e8e6e1;color:var(--ink);
-    font-family:"Source Serif 4",Georgia,serif;font-size:10.4pt;line-height:1.36;
+    font-family:"Source Serif 4",Georgia,serif;font-size:9.7pt;line-height:1.28;
   }
   .page{
-    width:210mm;min-height:297mm;margin:0 auto;padding:14mm 16mm;background:#fff;
+    width:210mm;min-height:297mm;margin:0 auto;padding:11mm 15mm;background:#fff;
     box-shadow:0 2px 18px rgba(0,0,0,.12);
   }
   a{color:var(--link);text-decoration:none}
-  h1{font-size:21pt;line-height:1.05;margin:0 0 1.6mm;letter-spacing:-.01em}
-  .role{margin:0 0 1.5mm;font-size:11.5pt}
-  .contact{margin:0;color:var(--muted);font-size:9.5pt}
+  h1{font-size:20pt;line-height:1.05;margin:0 0 1.4mm;letter-spacing:-.01em}
+  .role{margin:0 0 1.3mm;font-size:10.8pt}
+  .contact{margin:0;color:var(--muted);font-size:9pt}
   .contact a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
   h2{
-    font-size:9.6pt;font-weight:700;letter-spacing:.04em;margin:4.4mm 0 1.6mm;
-    padding-bottom:1mm;border-bottom:1px solid var(--rule);
+    font-size:9.2pt;font-weight:700;letter-spacing:.04em;margin:2.9mm 0 1.1mm;
+    padding-bottom:.7mm;border-bottom:1px solid var(--rule);
   }
-  p{margin:0 0 1.6mm}
-  ul{margin:0;padding-left:4.5mm}
-  li{margin-bottom:1mm}
-  .entry{margin-bottom:2.4mm}
-  .entry h3{font-size:11pt;margin:0 0 .6mm;font-weight:700}
-  .entry .meta{color:var(--muted);font-size:9.5pt;margin:0 0 1mm}
-  .kv{margin:0}
+  p{margin:0 0 1.2mm}
+  ul{margin:.4mm 0 0;padding-left:4.2mm}
+  li{margin-bottom:.5mm}
+  .entry{margin-bottom:1.6mm}
+  .entry h3{font-size:10.4pt;margin:0 0 .3mm;font-weight:700}
+  .entry .meta{color:var(--muted);font-size:9pt;margin:0 0 .6mm}
+  .tag{font-weight:400;color:var(--muted);font-size:8.8pt}
+  .tag::before{content:" · "}
+  .kv{margin:0 0 .6mm}
   .kv b{font-weight:700}
   @page{size:A4;margin:0}
   @media print{
     html,body{background:#fff;padding:0}
-    .page{width:auto;min-height:auto;margin:0;padding:14mm 16mm;box-shadow:none}
+    .page{width:auto;min-height:auto;margin:0;padding:12mm 15mm;box-shadow:none}
     a{color:var(--ink)}
   }
 </style>
@@ -51,59 +53,73 @@
   <p class="contact">
     <a href="mailto:eduardoma890@gmail.com">eduardoma890@gmail.com</a> ·
     <a href="https://github.com/Argentaa">github.com/Argentaa</a> ·
-    <a href="https://argentaa.github.io/">argentaa.github.io</a>
+    <a href="https://argentaa.github.io/">argentaa.github.io</a> ·
+    (55) 9 9688-8117
   </p>
 
   <h2>Resumo</h2>
-  <p>Desenvolvedor de sistemas web de ponta a ponta: modelagem de dados, backend, interface e operação. Trabalho com Python (Flask, FastAPI), Postgres e React, com deploy em Docker e Linux. Seis sistemas em produção para setor público, logística, saúde, varejo e delivery.</p>
+  <p>Sistemas web de ponta a ponta: modelagem de dados, backend, interface e operação. Python (Flask, FastAPI), Postgres e React, com deploy em Docker e Linux. Na Procuradoria de Seberi mantenho em produção o portal jurídico do município e os sistemas que o cercam; fora dele, sistemas em produção para logística, saúde, varejo e delivery.</p>
 
-  <h2>Formação</h2>
-  <p><b>Bacharelado em Sistemas de Informação</b> — Universidade Federal de Santa Maria, campus Frederico Westphalen. Cursando, sexto semestre.</p>
+  <h2>Experiência</h2>
+
+  <div class="entry">
+    <h3>Prefeitura Municipal de Seberi — Procuradoria Geral do Município</h3>
+    <p class="meta">Estagiário em desenvolvimento de sistemas · junho 2026 – atual</p>
+    <ul>
+      <li><b>Portal da Procuradoria:</b> processos, PAD, agenda, audiências, biblioteca digital e editor de documentos, com permissões por papel para procurador, estagiário e administração. Em uso no fluxo diário do órgão.</li>
+      <li><b>Integração com o IPM (atende.net):</b> worker que abre e movimenta processos por automação de navegador, já que o sistema não tem API pública — o processo nasce no portal e é reproduzido no IPM em segundo plano.</li>
+      <li><b>E-mail oficial:</b> fila no servidor com worker na rede da prefeitura, contornando o bloqueio geográfico do SMTP municipal, sem perder mensagem se a máquina local cair.</li>
+      <li><b>Outros sistemas do município:</b> Seberi+Limpa (coleta seletiva, PWA do cidadão) e Conecta Seberi (atendimento por WhatsApp), com deploy, backup e suporte aos servidores.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <h3>Compass UOL</h3>
+    <p class="meta">Estágio em desenvolvimento web · janeiro 2025 – 2025</p>
+    <p>React.js e Node.js; criação e manutenção de aplicações web em projetos ágeis.</p>
+  </div>
+
+  <div class="entry">
+    <h3>PradoSoft Sistemas</h3>
+    <p class="meta">Suporte de sistemas · dezembro 2024 – 2025</p>
+    <p>Suporte técnico online a empresas, instalação e manutenção de sistemas, desenvolvimento de utilitários e gestão de bancos de dados.</p>
+  </div>
+
+  <div class="entry">
+    <h3>JBS</h3>
+    <p class="meta">Jovem aprendiz em TI · abril 2023 – dezembro 2024</p>
+    <p>Suporte técnico e manutenção de hardware e software para os colaboradores.</p>
+  </div>
 
   <h2>Projetos em produção</h2>
 
   <div class="entry">
-    <h3>Argelog — SaaS de gestão de fretamento</h3>
-    <p class="meta">Produto, backend, frontend e infraestrutura · Flask, Postgres, Docker · <a href="https://www.argelog.site">argelog.site</a></p>
-    <p>Plataforma multiempresa para transportadora de turismo: mapa de assentos, calendário, financeiro e KPIs. Deploy em Docker com atualização sem derrubar sessão; hoje mais de uma empresa opera na mesma base.</p>
+    <h3>Argelog — SaaS de gestão de fretamento <span class="tag">Flask, Postgres, Docker · argelog.site</span></h3>
+    <p>Plataforma multiempresa para transportadora de turismo: mapa de assentos, calendário, financeiro e KPIs. Deploy em Docker com atualização sem derrubar sessão; mais de uma empresa na mesma base.</p>
   </div>
 
   <div class="entry">
-    <h3>Chefito — painel de pedidos e atendimento por IA</h3>
-    <p class="meta">Produto, backend e IA · Flask, Postgres, LangGraph, DeepSeek</p>
-    <p>Painel de pedidos em kanban, cardápio, caixa e chat, com atendente de IA no WhatsApp. O cardápio é fonte única, o checkout roda em máquina de estados e um auditor barra respostas antes do envio.</p>
+    <h3>Chefito — pedidos e atendimento por IA <span class="tag">Flask, Postgres, LangGraph, DeepSeek</span></h3>
+    <p>Painel de pedidos em kanban, cardápio, caixa e chat, com atendente de IA no WhatsApp. Cardápio como fonte única, checkout em máquina de estados e auditor que barra respostas antes do envio.</p>
   </div>
 
   <div class="entry">
-    <h3>Portal da Procuradoria — gestão jurídica pública</h3>
-    <p class="meta">Backend, frontend e operação · Flask, Postgres, OnlyOffice</p>
-    <p>Processos, PAD, agenda, audiências, pastas, biblioteca digital e editor de documentos, com permissões por papel para procurador, estagiário e administração. Em produção no fluxo da procuradoria municipal.</p>
+    <h3>EME Móveis — ERP e site <span class="tag">Flask, Postgres, WhatsApp</span></h3>
+    <p>ERP de marcenaria com estoque, compras, produção, financeiro e atendimento por WhatsApp, além do site institucional.</p>
   </div>
 
   <div class="entry">
-    <h3>EME Móveis — ERP e site</h3>
-    <p class="meta">Backend, frontend e integração · Flask, Postgres, WhatsApp</p>
-    <p>ERP de marcenaria com estoque, compras, produção, financeiro e atendimento por WhatsApp, além do site institucional da empresa.</p>
+    <h3>Dental IA — segmentação de tomografia <span class="tag">FastAPI, nnU-Net, DICOM</span></h3>
+    <p>Pipeline que segmenta CBCT para medir osso acima do canal mandibular, com editor de contorno e orçamento. Pesquisa e demonstração; não emite diagnóstico.</p>
   </div>
 
-  <div class="entry">
-    <h3>Seberi+Limpa — coleta seletiva</h3>
-    <p class="meta">Projeto de extensão · React, Flask, PWA · <a href="https://seberimaislimpa.pmseberi.com.br">seberimaislimpa.pmseberi.com.br</a></p>
-    <p>Aplicativo com rota de coleta do dia, mapa, denúncias e conteúdo de educação ambiental, usado pela prefeitura de Seberi.</p>
-  </div>
-
-  <div class="entry">
-    <h3>Dental IA — segmentação de tomografia</h3>
-    <p class="meta">Pesquisa aplicada · FastAPI, nnU-Net, DICOM</p>
-    <p>Pipeline que segmenta CBCT com DentalSegmentator para medir osso acima do canal mandibular, com editor de contorno e orçamento. Pesquisa e demonstração, não emite diagnóstico.</p>
-  </div>
+  <h2>Formação</h2>
+  <p><b>Bacharelado em Sistemas de Informação</b> — Universidade Federal de Santa Maria, campus Frederico Westphalen. Cursando, sexto semestre.</p>
+  <p><b>Técnico em Informática</b> — Instituto Federal Farroupilha (2020 – 2023).</p>
 
   <h2>Competências</h2>
-  <p class="kv"><b>Linguagens:</b> Python, JavaScript/TypeScript, SQL.</p>
-  <p class="kv"><b>Backend:</b> Flask, FastAPI, SQLAlchemy, Postgres, Redis.</p>
-  <p class="kv"><b>Frontend:</b> React, HTML/CSS, Vite.</p>
-  <p class="kv"><b>Infraestrutura:</b> Docker, Dokploy, Traefik, Nginx, Linux, Git.</p>
-  <p class="kv"><b>Dados e IA:</b> LangGraph, LLMs, DICOM/NIfTI, nnU-Net.</p>
+  <p class="kv"><b>Linguagens:</b> Python, JavaScript/TypeScript, SQL. <b>Backend:</b> Flask, FastAPI, SQLAlchemy, Postgres, Redis.</p>
+  <p class="kv"><b>Frontend:</b> React, HTML/CSS, Vite. <b>Infra:</b> Docker, Dokploy, Traefik, Nginx, Linux, Git. <b>Dados e IA:</b> LangGraph, LLMs, DICOM/NIfTI, nnU-Net.</p>
 </div>
 </body>
 </html>
