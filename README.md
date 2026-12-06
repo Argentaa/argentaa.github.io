@@ -63,5 +63,5 @@ GitHub Pages, repositório `Argentaa/argentaa.github.io`, branch `main` na raiz.
 - E-mail público: `eduardoma890@gmail.com` (veio do histórico do git).
 - A captura do Argelog é do código atual rodando localmente, com dados de demonstração; a faixa amarela na imagem avisa.
 - A captura do Chefito é o painel de pedidos (`Dashboard-Restaurante-Github`) rodando local com Postgres descartável e dados de demonstração; nenhum dado de cliente real foi usado.
-- Portal e Dental usam capturas de outubro de 2026; Seberi+Limpa, de dezembro de 2026 (app em produção, localização no centro de Seberi).
+- Dental usa captura de outubro de 2026; Seberi+Limpa, de dezembro de 2026 (app em produção, localização no centro de Seberi) e o portal, de dezembro de 2026, rodando em instância local com dados fictícios (nenhum dado de cliente).
 - O Portal da Procuradoria aparece sem link público.
