@@ -21,13 +21,14 @@ index.html      página pessoal: trabalho, notas, sobre, contato
 styles.css      uma coluna, sem animação, responsivo
 curriculo.html  currículo em A4 para impressão
 curriculo.pdf   PDF de uma página (gerado do HTML)
-assets/         argelog.webp, chefito.webp, portal.webp, dental.webp, og.jpg
+assets/         argelog.webp, chefito.webp, seberi.webp, seberi-mapa.webp,
+                portal.webp, dental.webp, og.jpg
 ```
 
 ## O que está na página
 
 - **Trabalho**: lista de 10 projetos com setor, descrição curta e stack.
-- **Notas**: quatro textos sobre Argelog, Chefito (painel + WhatsApp), Portal da Procuradoria e Dental IA, cada um com captura e legenda.
+- **Notas**: cinco textos sobre Argelog, Chefito (painel + WhatsApp), Seberi+Limpa, Portal da Procuradoria e Dental IA, cada um com captura e legenda.
 - **Sobre** e **contato** em prosa, sem cards.
 - **Currículo em PDF** no menu e no contato.
 
@@ -62,5 +63,5 @@ GitHub Pages, repositório `Argentaa/argentaa.github.io`, branch `main` na raiz.
 - E-mail público: `eduardoma890@gmail.com` (veio do histórico do git).
 - A captura do Argelog é do código atual rodando localmente, com dados de demonstração; a faixa amarela na imagem avisa.
 - A captura do Chefito é o painel de pedidos (`Dashboard-Restaurante-Github`) rodando local com Postgres descartável e dados de demonstração; nenhum dado de cliente real foi usado.
-- Portal e Dental usam capturas de outubro de 2026.
+- Portal e Dental usam capturas de outubro de 2026; Seberi+Limpa, de dezembro de 2026 (app em produção, localização no centro de Seberi).
 - O Portal da Procuradoria aparece sem link público.
